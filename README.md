@@ -1,4 +1,4 @@
-# Hi, I'm Yinchi 👋
+# Hi, I'm Yinchi 
 
 **Backend Engineer · Python & Go**
 
